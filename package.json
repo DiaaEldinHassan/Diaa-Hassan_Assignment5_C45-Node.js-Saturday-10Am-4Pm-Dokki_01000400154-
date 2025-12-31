@@ -1,0 +1,17 @@
+{
+  "name": "Assignment5",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "start:dev": "node --watch main.js"
+  },
+  "keywords": [],
+  "author": "Diaa Eldin Hassan",
+  "license": "ISC",
+  "packageManager": "pnpm@10.25.0",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
